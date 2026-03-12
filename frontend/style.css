@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-container {
+    width: 90%;
+    max-width: 1200px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #1d2671;
+}
+
+header p {
+    color: #666;
+    margin-top: 8px;
+}
+
+.upload-card {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.upload-card input {
+    display: none;
+}
+
+.upload-card label {
+    background: #1d2671;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-card label:hover {
+    background: #c33764;
+}
+
+.diagram-card {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.diagram-card h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#diagram {
+  width: 100%;
+  height: 80vh;
+  background: #ffffff;
+  border-radius: 12px;
+}
+.upload-section {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.file-box {
+  width: 260px;
+  height: 70px;
+  border: 2px dashed #1f2a6d;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: #f8f9ff;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2a6d;
+}
+
+.file-box:hover {
+  background: #1f2a6d;
+  color: white;
+  border-color: #1f2a6d;
+}
+
+.file-box input {
+  display: none;
+}
+.info-box {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f4f6ff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
